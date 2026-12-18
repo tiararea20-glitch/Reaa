@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiara Andrea Gustiar (Rea) — Graphic Designer Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Tiara Andrea Gustiar (Rea), a Graphic Designer and third-semester Electrical Engineering student at the University of Lampung."
+  />
+
+  <!-- Google Fonts: Modern Serif Headings + Clean Sans-Serif Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Rea portfolio home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-text">Rea<span class="brand-dot">.</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Let's Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-glow hero-glow--top"></div>
+        <div class="hero-glow hero-glow--bottom"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Tiara Andrea Gustiar
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I'm <span class="title-accent">Rea.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Graphic Designer &amp; Creative Enthusiast.
+          </p>
+
+          <p class="hero-intro">
+            A third-semester Electrical Engineering student at the University of Lampung
+            with a passion for crafting clear, engaging visual designs that thoughtfully
+            communicate a message.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-pill">
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span>Graphic Designer</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span>University of Lampung</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo (Split Layout) -->
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-arch">
+              <img src="foto-rea.png" alt="Tiara Andrea Gustiar" />
+            </div>
+
+            <!-- Floating soft editorial note -->
+            <div class="floating-card" aria-hidden="true">
+              <span class="floating-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3L14.3 8.7L20 11L14.3 13.3L12 19L9.7 13.3L4 11L9.7 8.7L12 3Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <div class="floating-text">
+                <span class="floating-label">Focus</span>
+                <span class="floating-value">Visual Storytelling</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section (Editorial Layout) -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">About Me</p>
+          <h2 id="about-heading" class="section-title">Design with Clarity &amp; Purpose</h2>
+        </div>
+
+        <div class="about-editorial-grid">
+          <!-- Left Editorial Column: Pull Quote & Education Card -->
+          <aside class="about-sidebar reveal">
+            <blockquote class="editorial-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <p>
+                For me, design isn't just about making something look appealing,
+                but also about how to convey a message through visuals.
+              </p>
+            </blockquote>
+
+            <div class="education-card">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 4L3 8.5L12 13L21 8.5L12 4Z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6.5 10.5V16C6.5 17.6569 8.96243 19 12 19C15.0376 19 17.5 17.6569 17.5 16V10.5"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <p class="card-eyebrow">Education</p>
+              <h3 class="education-school">University of Lampung</h3>
+              <p class="education-major">Electrical Engineering</p>
+              <div class="education-status">
+                <span class="status-pill">Currently in the 3rd Semester</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Editorial Column: Complete Biography -->
+          <article class="about-bio-card reveal">
+            <div class="bio-header">
+              <span class="bio-tag">Personal Story</span>
+              <span class="bio-rule" aria-hidden="true"></span>
+            </div>
+
+            <div class="bio-paragraphs">
+              <p class="bio-lead">
+                I am Rea, a third-semester Electrical Engineering student at the University of Lampung.
+                I began exploring the world of design in high school and continued to develop my skills
+                through my role as Chair of the Technology and Information Division (PDD) in the Student
+                Council during high school.
+              </p>
+              <p>
+                I enjoy creating visual designs that are clear, engaging, and effective at conveying a message.
+              </p>
+              <p>
+                I'm experienced in using Canva, Figma, and ibis Paint X to create a variety of designs.
+                For me, design isn't just about making something look appealing, but also about how to
+                convey a message through visuals.
+              </p>
+              <p>
+                I want to continue learning, developing my skills, and trying new things in the world of
+                graphic design.
+              </p>
+            </div>
+
+            <div class="bio-footer">
+              <div class="bio-detail">
+                <span class="bio-detail-label">Full Name</span>
+                <span class="bio-detail-value">Tiara Andrea Gustiar</span>
+              </div>
+              <div class="bio-detail">
+                <span class="bio-detail-label">Preferred Name</span>
+                <span class="bio-detail-value">Rea</span>
+              </div>
+              <div class="bio-detail">
+                <span class="bio-detail-label">Role</span>
+                <span class="bio-detail-value">Graphic Designer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <p class="section-kicker">Creative Toolkit</p>
+          <h2 id="skills-heading" class="section-title">Design Tools I Work With</h2>
+          <p class="section-subtitle">
+            Platforms I use to bring visual concepts, layouts, and illustrations to life.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Canva -->
+          <article class="skill-card reveal">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <rect x="4" y="4" width="28" height="28" rx="14" stroke="currentColor" stroke-width="1.8" />
+                <path
+                  d="M22.2 14.3C21.2 13.1 19.8 12.5 18.2 12.5C15 12.5 12.7 15 12.7 18.2C12.7 21.4 14.9 23.6 18 23.6C19.9 23.6 21.4 22.8 22.5 21.3"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3 class="skill-title">Canva</h3>
+            <p class="skill-desc">
+              Visual layouts, graphic compositions, and clean communication assets crafted for clarity and appeal.
+            </p>
+            <div class="skill-ornament" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </article>
+
+          <!-- Figma -->
+          <article class="skill-card skill-card--blush reveal">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path
+                  d="M14.5 7.5H18V14.5H14.5C12.567 14.5 11 12.933 11 11C11 9.067 12.567 7.5 14.5 7.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M18 7.5H21.5C23.433 7.5 25 9.067 25 11C25 12.933 23.433 14.5 21.5 14.5H18V7.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M14.5 14.5H18V21.5H14.5C12.567 21.5 11 19.933 11 18C11 16.067 12.567 14.5 14.5 14.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <circle cx="21.5" cy="18" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                <path
+                  d="M14.5 21.5H18V25C18 26.933 16.433 28.5 14.5 28.5C12.567 28.5 11 26.933 11 25C11 23.067 12.567 21.5 14.5 21.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+            <h3 class="skill-title">Figma</h3>
+            <p class="skill-desc">
+              Structured interface layouts, visual systems, and collaborative design exploration with balanced spacing.
+            </p>
+            <div class="skill-ornament" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </article>
+
+          <!-- ibis Paint X -->
+          <article class="skill-card reveal">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path
+                  d="M25.5 10.5L13.5 22.5L10.5 25.5L13.5 24.5L25.5 12.5C26.3 11.7 26.3 11.3 25.5 10.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M10.5 25.5C9.4 26.6 8 26.4 7.5 25.5C7 24.6 7.8 23.2 9.2 22.8C10.2 22.5 11.2 23.1 11.5 24"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M20.5 12.5L23.5 15.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3 class="skill-title">ibis Paint X</h3>
+            <p class="skill-desc">
+              Digital illustration, custom graphic details, and expressive brushwork tailored for creative visuals.
+            </p>
+            <div class="skill-ornament" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Experience</p>
+          <h2 id="experience-heading" class="section-title">Organizational Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+
+            <div class="experience-card">
+              <div class="experience-header">
+                <div class="experience-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3.5" y="5.5" width="17" height="13" rx="2.5" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M8 10H16M8 14H13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="experience-org">Student Council – High School</span>
+                  <h3 class="experience-role">
+                    Chair of the Technology and Information Division (PDD)
+                  </h3>
+                </div>
+              </div>
+
+              <p class="experience-summary">
+                Served as Chair of the Technology and Information Division (PDD) in the Student Council
+                during high school, where I continued developing my graphic design skills after beginning
+                to explore design.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Elegant Empty State) -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <p class="section-kicker">Portfolio</p>
+          <h2 id="projects-heading" class="section-title">Selected Works</h2>
+        </div>
+
+        <div class="empty-state-card reveal">
+          <div class="empty-illustration" aria-hidden="true">
+            <svg viewBox="0 0 260 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Soft background halo -->
+              <ellipse cx="130" cy="100" rx="92" ry="68" fill="#F2D5DE" fill-opacity="0.45" />
+              <circle cx="52" cy="64" r="14" fill="#F8E8EC" stroke="#EDE1D5" stroke-width="1.5" />
+              <circle cx="212" cy="134" r="18" fill="#FFF8EF" stroke="#EDE1D5" stroke-width="1.5" />
+
+              <!-- Layered editorial frames / canvas -->
+              <rect
+                x="62"
+                y="42"
+                width="124"
+                height="96"
+                rx="14"
+                transform="rotate(-4 62 42)"
+                fill="#FFF8EF"
+                stroke="#EDE1D5"
+                stroke-width="2"
+              />
+              <rect
+                x="78"
+                y="50"
+                width="124"
+                height="96"
+                rx="14"
+                fill="#F8E8EC"
+                stroke="#DDA9B8"
+                stroke-width="2"
+              />
+
+              <!-- Decorative composition inside canvas -->
+              <rect x="94" y="68" width="92" height="44" rx="8" fill="#FFF8EF" stroke="#EDE1D5" stroke-width="1.5" />
+              <circle cx="114" cy="86" r="8" fill="#F2D5DE" />
+              <path
+                d="M98 106L122 86L142 100L158 88L182 106"
+                stroke="#DDA9B8"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect x="94" y="122" width="54" height="6" rx="3" fill="#DDA9B8" fill-opacity="0.55" />
+              <rect x="94" y="133" width="36" height="5" rx="2.5" fill="#EDE1D5" />
+
+              <!-- Sparkles -->
+              <path
+                d="M214 50L216.5 57.5L224 60L216.5 62.5L214 70L211.5 62.5L204 60L211.5 57.5L214 50Z"
+                fill="#DDA9B8"
+              />
+              <path
+                d="M45 126L46.8 131.2L52 133L46.8 134.8L45 140L43.2 134.8L38 133L43.2 131.2L45 126Z"
+                fill="#DDA9B8"
+              />
+            </svg>
+          </div>
+
+          <p class="empty-state-message">Creative works are coming soon.</p>
+          <p class="empty-state-subtext">
+            I am currently continuing to learn, explore new ideas, and build thoughtful visual pieces.
+            Thank you for visiting!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Social Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="section-kicker">Get in Touch</p>
+          <h2 id="contact-heading" class="section-title">Let's Connect</h2>
+          <p class="contact-copy">
+            Interested in connecting or following my creative journey as a Graphic Designer?
+            You can reach me directly on LinkedIn.
+          </p>
+
+          <a
+            href="https://www.linkedin.com/in/tiara-andrea-gustiar"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-linkedin"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.8" />
+              <path d="M8 10.5V16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <circle cx="8" cy="7.7" r="1" fill="currentColor" />
+              <path
+                d="M11.5 16.5V10.5M11.5 13C11.5 11.4 12.8 10.5 14.3 10.5C15.8 10.5 16.5 11.5 16.5 13.1V16.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Connect on LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Tiara Andrea Gustiar <span aria-hidden="true">·</span> Rea</p>
+      <p class="footer-note">Graphic Designer &amp; Electrical Engineering Student, University of Lampung</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
